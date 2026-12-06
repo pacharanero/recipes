@@ -98,6 +98,7 @@ See the dedicated [Cocktails index](recipes/cocktails/index.md) for all 107 cock
 - [Fridge Raid Sauerkraut](recipes/preserves/fridge-raid-sauerkraut.md)
 - [Homemade Extra-Thick Mayonnaise](recipes/preserves/extra-thick-mayonnaise.md)
 - [Indian Lime Pickle](recipes/preserves/indian-lime-pickle.md)
+- [Japanese Sesame Dressing](recipes/preserves/japanese-sesame-dressing.md)
 - [Ketchup Pikantny (Polish-Style Spiced Tomato Ketchup)](recipes/preserves/ketchup-pikantny.md)
 - [Keto Fresh Tomato Ketchup](recipes/preserves/keto-fresh-tomato-ketchup.md)
 - [Lime Marmalade](recipes/preserves/lime-marmalade.md)

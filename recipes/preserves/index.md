@@ -11,7 +11,7 @@ category: Preserves & Condiments
 
 Jams, chutneys, pickles, ferments, sauces and dressings: anything made to keep, or made to go alongside something else.
 
-28 recipes in this section, listed alphabetically.
+29 recipes in this section, listed alphabetically.
 
 ## All recipes
 
@@ -24,6 +24,7 @@ Jams, chutneys, pickles, ferments, sauces and dressings: anything made to keep, 
 - [Fridge Raid Sauerkraut](fridge-raid-sauerkraut.md)
 - [Homemade Extra-Thick Mayonnaise](extra-thick-mayonnaise.md)
 - [Indian Lime Pickle](indian-lime-pickle.md)
+- [Japanese Sesame Dressing](japanese-sesame-dressing.md)
 - [Ketchup Pikantny (Polish-Style Spiced Tomato Ketchup)](ketchup-pikantny.md)
 - [Keto Fresh Tomato Ketchup](keto-fresh-tomato-ketchup.md)
 - [Lime Marmalade](lime-marmalade.md)
