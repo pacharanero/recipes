@@ -31,6 +31,7 @@ Every section below is also published as a landing page on the site, for example
 - [Peanut Chocolate Oat Protein Energy Bars](recipes/baking/peanut-choc-oat-protein-bars.md)
 - [Protein Ice Cream](recipes/baking/protein-ice-cream.md)
 - [Sponge Cakes with Olive Oil (Magdalenas)](recipes/baking/sponge-cakes-with-olive-oil-magdalenas.md)
+- [Traditional Irish Soda Bread](recipes/baking/irish-soda-bread.md)
 - [Ultimate Easy Gingerbread](recipes/baking/ultimate-easy-gingerbread.md)
 
 ## Basics & Staples

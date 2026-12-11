@@ -11,7 +11,7 @@ category: Baking & Sweets
 
 Breads, biscuits, cakes, puddings and confectionery. Mostly things that need an oven, a bit of patience, or both.
 
-21 recipes in this section, listed alphabetically.
+22 recipes in this section, listed alphabetically.
 
 ## All recipes
 
@@ -35,4 +35,5 @@ Breads, biscuits, cakes, puddings and confectionery. Mostly things that need an 
 - [Peanut Chocolate Oat Protein Energy Bars](peanut-choc-oat-protein-bars.md)
 - [Protein Ice Cream](protein-ice-cream.md)
 - [Sponge Cakes with Olive Oil (Magdalenas)](sponge-cakes-with-olive-oil-magdalenas.md)
+- [Traditional Irish Soda Bread](irish-soda-bread.md)
 - [Ultimate Easy Gingerbread](ultimate-easy-gingerbread.md)
