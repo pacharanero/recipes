@@ -4,7 +4,7 @@ site_url: https://pacharanero.github.io/recipes/
 repo_url: https://github.com/pacharanero/recipes
 repo_name: pacharanero/recipes
 edit_uri: edit/main/recipes/
-copyright: Marcus Baw 2026 - CC BY-SA 4.0
+copyright: Marcus Baw <span id="copyright-year"></span> - CC BY-SA 4.0
 
 docs_dir: recipes
 
